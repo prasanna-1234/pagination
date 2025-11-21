@@ -1,0 +1,40 @@
+.outer-container {
+  border: 3px solid gray;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.inner-container {
+  background-color: green;
+  text-align: left;
+  transition: 0.5 ease-in;
+  color: white;
+}
+.background-container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px;
+  background-color: beige;
+}
+.card-container {
+  height: 150px;
+  width: 150px;
+  padding: 10px;
+  background-color: white;
+  margin: 10px;
+  border: 1px solid black;
+}
+.image {
+  height: 60px;
+  width: 60px;
+}
+.pagination-container {
+  padding: 10px;
+}
+.pagination-box {
+  border: 1px solid black;
+  padding: 5px;
+  margin: 2px;
+}
+.selected-box {
+  background-color: aqua;
+}
